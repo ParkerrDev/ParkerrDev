@@ -1,13 +1,13 @@
-### 👋 Hi, I’m @ParkerrDev
+# Andrew Parker Hunt
 
-I am interested in software development, computer science, and cybersecurity.
+I build desktop software for Omarchy and tools for writing HolyC in a browser. Here are three projects you can try.
 
-You can learn more about me on my website: [parkerhunt.me](https://parkerhunt.me)
+[![Vetro bends a desktop window, TempleOS-Web runs HolyC, and SlopLang tests wing profiles](docs/demo.webp)](https://parkerhunt.me)
 
-Floyd B. Buchanan High School Alumni (Class of 2026)
+[Vetro](https://github.com/ParkerrDev/vetro) · [TempleOS in your browser](https://templeosweb.netlify.app/) · [SlopLang](https://slop-lang.org/)
+
+I’m interested in computer science and cybersecurity. I graduated from Floyd B. Buchanan High School in 2026.
 
 ## Connect with me
-- [Resume](https://parkerhunt.me/resume/)
-- [Website](https://parkerhunt.me)
-- [LinkedIn](https://www.linkedin.com/in/andrewparkerh/)
-- [X](https://x.com/AndrewParkerH)
+
+[Website](https://parkerhunt.me) · [Résumé](https://parkerhunt.me/resume/) · [LinkedIn](https://www.linkedin.com/in/andrewparkerh/) · [X](https://x.com/AndrewParkerH)
